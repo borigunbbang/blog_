@@ -91,6 +91,13 @@
 
         var body = document.querySelector('.post-content');
         if (body) {
+          body.querySelectorAll('table').forEach(function (t) {
+            var wrap = document.createElement('div');
+            wrap.className = 'table-wrap';
+            t.parentNode.insertBefore(wrap, t);
+            wrap.appendChild(t);
+          });
+
           var hs = body.querySelectorAll('h2, h3');
           if (hs.length >= 4) {
             var toc = document.createElement('nav');

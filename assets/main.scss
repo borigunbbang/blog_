@@ -1149,9 +1149,17 @@ a.tag-chip:hover {
   margin: 1.4em 0;
   font-size: 14.5px;
   line-height: 1.6;
-  display: block;
-  overflow-x: auto;
   background: var(--paper);
+}
+
+// 표가 본문보다 넓을 때만 가로 스크롤 (래퍼는 default.html 스크립트가 씌운다)
+.post-content .table-wrap {
+  overflow-x: auto;
+  margin: 1.4em 0;
+}
+
+.post-content .table-wrap > table {
+  margin: 0;
 }
 
 .post-content table th,
